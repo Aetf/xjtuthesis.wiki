@@ -11,4 +11,4 @@
 
 ## 如何报告兼容性情况 ##
 
-请阅读[Compability](Compability.md)页面.
+请阅读[Compability](Compability)页面.
