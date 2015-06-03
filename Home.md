@@ -6,20 +6,30 @@
 | 帮助         | 要使用 LaTeX 排版学位论文的西安交大学生      |
 | 解决         | 学位论文排版的大部分格式问题                 |
 
-相关链接: [twitter](https://twitter.com/xjtuthesis) [新浪微博](http://weibo.com/xjtuthesis) **[文档](http://code.google.com/p/xjtuthesis/wiki/Landing?tm=6)** [学士示例](http://multiple1902.googlecode.com/files/bachelor.pdf) [博士示例](http://multiple1902.googlecode.com/files/doctor.pdf) ([Latest](http://code.google.com/p/xjtuthesis/source/browse/base/xjtuthesis.cls) / [Raw file](http://xjtuthesis.googlecode.com/hg/base/xjtuthesis.cls)) **[购买方正新书宋简体](http://item.taobao.com/item.htm?id=20077875366)** [免费的文鼎 AR PL 上海宋](http://www.freedesktop.org/wiki/Software/CJKUnifonts/Download/)
+示例文档:
+- [学士示例](examples/bachelor.pdf)
+- [博士示例](examples/doctor.pdf)
+- (源文件[在线](https://github.com/Aetf/xjtuthesis/blob/master/base/xjtuthesis.cls) / [Raw](https://raw.githubusercontent.com/Aetf/xjtuthesis/master/base/xjtuthesis.cls))
 
+社交平台(原作者multiple1902维护,现已停止更新):
+- [twitter](https://twitter.com/xjtuthesis)
+- [新浪微博](http://weibo.com/xjtuthesis)
+
+相关链接:
+- **[文档](Landing.md)**
+- **[购买方正新书宋简体](http://item.taobao.com/item.htm?id=20077875366)**
+- [免费的文鼎 AR PL 上海宋](http://www.freedesktop.org/wiki/Software/CJKUnifonts/Download/)
 
 ---
 
-
 ## 免责声明 ##
 
-`XJTUthesis` 是个人项目. 学校的相关部门没有提供任何有益的协助. 使用者应当自行承担一切后果. 详见[协议](https://xjtuthesis.googlecode.com/hg/LICENSE)(英文).
+`XJTUthesis` 是个人项目. 学校的相关部门没有提供任何有益的协助. 使用者应当自行承担一切后果. 详见[协议](https://github.com/Aetf/xjtuthesis/blob/master/LICENSE)(英文).
 
 ## 我要用可是我心里没有底我该联系谁 ##
 
-  * **本科生\*和系里联系
-  ***研究生\*和研究生院学位办(周主任)联系. 电话: 82668899. 办公地址: 教学主楼1311室. 电子邮件: xwb@mail.xjtu.edu.cn ([从来不回](https://code.google.com/p/xjtuthesis/wiki/Letters)).
+  * **本科生**和系里联系
+  * *研究生**和研究生院学位办(周主任)联系. 电话: 82668899. 办公地址: 教学主楼1311室. 电子邮件: xwb@mail.xjtu.edu.cn ([从来不回](Letters.md)).
 
 ## 同类解决方案 ##
 
