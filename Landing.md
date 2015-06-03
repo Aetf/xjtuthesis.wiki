@@ -18,5 +18,5 @@
   * [依赖宏包文档](DependencyDocs.md) (英文)
 
 ## 关于`XJTUthesis` ##
-  * [许可证](http://code.google.com/p/xjtuthesis/source/browse/LICENSE) (英文): 了解我的权利
+  * [许可证](https://github.com/Aetf/xjtuthesis/blob/master/LICENSE) (英文): 了解我的权利
   * [致谢](Acknowledgements.md) (英文): 快快成为这个名单上的一员吧

@@ -9,18 +9,19 @@
 示例文档:
 - [学士示例](examples/bachelor.pdf)
 - [博士示例](examples/doctor.pdf)
-- (源文件[在线](https://github.com/Aetf/xjtuthesis/blob/master/base/xjtuthesis.cls) / [Raw](https://raw.githubusercontent.com/Aetf/xjtuthesis/master/base/xjtuthesis.cls))
+- 源文件([在线](https://github.com/Aetf/xjtuthesis/blob/master/base/xjtuthesis.cls) / [Raw](https://raw.githubusercontent.com/Aetf/xjtuthesis/master/base/xjtuthesis.cls))
 
-社交平台(原作者multiple1902维护,现已停止更新):
+社交平台(由原作者multiple1902维护,现已停止更新):
 - [twitter](https://twitter.com/xjtuthesis)
 - [新浪微博](http://weibo.com/xjtuthesis)
 
 相关链接:
-- **[文档](Landing.md)**
 - **[购买方正新书宋简体](http://item.taobao.com/item.htm?id=20077875366)**
 - [免费的文鼎 AR PL 上海宋](http://www.freedesktop.org/wiki/Software/CJKUnifonts/Download/)
 
 ---
+
+## >>>[从这里进入文档](Landing.md)<<< ##
 
 ## 免责声明 ##
 
@@ -34,4 +35,4 @@
 ## 同类解决方案 ##
 
   * Shujun Li （hooklee）的 [西安交通大学博士学位论文cls文档类](http://www.hooklee.com/default.asp?t=TeX%2FLaTeX)，最后更新于 2009 年 2 月 24 日
-  * Haoyun 的 [本科生毕业论文模板 (xjtuthss)](http://xjtuthesis.sinaapp.com/)，[相关帖子](http://bbs.xjtu.edu.cn/BMY/con?B=thesis&F=M.1367163286.A)
+  * Haoyun 的 [本科生毕业论文模板 (xjtuthss)](http://xjtuthesis.sinaapp.com/)，[相关帖子](http://bbs.xjtu.edu.cn/BMY/con?B=thesis&F=M.1367163286.A)(已经成为死链)
