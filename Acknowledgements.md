@@ -11,3 +11,5 @@ I would like to show my respect and appreciation towards the following people:
   * **Shellex Wai** of China Academy of Science for publishing nenuthesis, which I learnt a lot from,
   * **Shujun Lee** of University of Surrey for publishing his xjtuthesis, which inspired me,
   * **Wander** of Xi'an Jiaotong University for reporting several issues and commiting code.
+  * **Aetf** of Xi'an Jiaotong University for host the project on Github after the death of Google Code
+  * **Jingkai Tang** of Xi'an Jiaotong Univeristy for reporting several issues.

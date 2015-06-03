@@ -1,7 +1,5 @@
 # XJTUthesis的常见问题(FAQ) #
 
-
-
 ## 关于`xjtuthesis` ##
 
 ### `XJTUthesis` 是为谁提供的? ###
@@ -28,8 +26,6 @@
 
 ### 如何得到`XJTUthesis`的源代码? ###
 
-请点击项目主页的[Download标签](https://code.google.com/p/xjtuthesis/downloads/list). 通常最新发布的版本会出现在最上面.
-
 把`xjtuthesis.cls`这个类文件和你的论文的主文件如`bachelor.tex`放在同一个目录下, 它就可以正常编译了. 当然, 你也可以用安装 LaTeX 宏包的一般方法, 把它安装到`texmf`目录下, 如果你知道怎么做的话.
 
 ### 如何升级`XJTUthesis`到最新版? ###
@@ -43,7 +39,6 @@
   * 订阅[xjtuthesis在Google Groups的讨论组](https://groups.google.com/group/xjtuthesis),
   * 关注本项目的 [twitter 帐号](https://twitter.com/xjtuthesis) 或者[新浪微博帐号](http://weibo.com/xjtuthesis),
   * 关注兵马俑 BBS 的 [thesis 版面](http://bbs.xjtu.edu.cn/BMY/home?B=thesis),
-  * 订阅本项目的 [Downloads](https://code.google.com/p/xjtuthesis/downloads/list) 列表.
 
 ### 我应该用哪个LaTeX发行版? ###
 
@@ -63,7 +58,7 @@ CTeX中的WinEdt(共享软件)是被破解过的. 可以一直用下去而不会
 
 ### 如何反馈问题? 给multiple1902发邮件? ###
 
-表这样. 如果你要反馈`xjtuthesis`的问题(issue), 请使用我们在Google Code的项目页面上的[Issue Tracker](https://code.google.com/p/xjtuthesis/issues/list).
+表这样. 如果你要反馈`xjtuthesis`的问题(issue), 请使用我们在Github的项目页面上的[Issue Tracker](https://github.com/Aetf/xjtuthesis/issues).
 
 ### 我可以在issue tracker上发布不是反馈问题的帖子吗? ###
 
@@ -79,6 +74,8 @@ CTeX中的WinEdt(共享软件)是被破解过的. 可以一直用下去而不会
 
 各种形式的支持都很棒. 比如, 你可以提交补丁, 甚至成为项目开发者. 当然, 向你周围的人推荐 `xjtuthesis` 项目也是很重要的.
 
-### 为什么不把`XJTUthesis`托管在GitHub或者BitBucket上? ###
+### ~~为什么不把`XJTUthesis`托管在GitHub或者BitBucket上?~~ ###
 
-出于一些原因, 我希望`xjtuthesis`成为一个没有歧义的项目名称. fork 将会破坏副本的一致性. 如果你想向 `xjtuthesis` 项目作出贡献, 欢迎成为一名开发者(committer).
+~~出于一些原因, 我希望`xjtuthesis`成为一个没有歧义的项目名称. fork 将会破坏副本的一致性. 如果你想向 `xjtuthesis` 项目作出贡献, 欢迎成为一名开发者(committer).~~
+
+现维护者按：很可惜，Google Code现在关闭了，于是我将此项目转移到Github上来.
