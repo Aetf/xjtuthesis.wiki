@@ -11,7 +11,6 @@
   * **[如何编译](HowToCompile)**: 首次编译前必读
 
 ## 深入了解`XJTUthesis` ##
-  * [版本路线](Roadmap): 神马时候发布正式版呢
   * [格式规范](Standards): 看看是不是真的符合规范
   * [兼容性](Compability): 兼容很多系统哦
   * [ChangeLog](ChangeLog): 更新很勤快呢
