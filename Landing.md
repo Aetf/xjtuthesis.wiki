@@ -13,7 +13,7 @@
 ## 深入了解 `XJTUthesis`
   * [格式规范](Standards): 看看是不是真的符合规范
   * [兼容性](Compability): 兼容很多系统哦
-  * [ChangeLog](ChangeLog): 更新很勤快呢
+  * [ChangeLog](https://github.com/Aetf/xjtuthesis/blob/master/CHANGELOG): 更新很勤快呢
   * [依赖宏包文档](DependencyDocs) (英文)
 
 ## 关于 `XJTUthesis`
