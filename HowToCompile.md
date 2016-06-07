@@ -92,15 +92,15 @@ make doctor
 不出意外的话, 你应该可以在 `build` 文件夹中找到生成的 `pdf` 文件, 文件名为 `bachelor.pdf` 或 `master.pdf` 或 `doctor.pdf`.
 
 ##### 在图形界面下编译
-用你的 LaTeX 编辑器打开你要编译的`.tex`文件，在编译前你需要执行以下步骤
+用你的 LaTeX 编辑器打开你要编译的 `.tex` 文件，在编译前你需要执行以下步骤
 
 * 配置编译环境.
     + 设置编译时的 `TEXINPUTS` 和 `BSTINPUTS` 环境变量, 使其指向 `xjtuthesis/base` 文件夹. 如 `TEXINPUTS=xjtuthesis/base:` `BSTINPUTS=xjtuthesis/base:`. 注意末尾的 `:` 是必须的, 否则编译时无法找到系统自带的宏包.
 * 选择使用 `xelatex` 模式.
 
-在不同的编辑器上, 操作步骤会有所不同. 编辑器方面, 你的选择太丰富了, 我们很难给出一个统一的指导.
+在不同的编辑器上, 操作步骤会有所不同. 编辑器方面, 你的选择太丰富了, 我们很难给出一个统一的指导， 请参考编辑器的文档进行操作.
 
-注意1: 如果你不知道如何设置 `TEXINPUTS` 和 `BSTINPUTS`, 一个简单的方法是将 `xjtuthesis/base` 文件夹内的所有文件复制到与你要编译的 `.tex` 文件相同的目录后再进行编译.
+__注意 1__: 如果你不知道如何设置 `TEXINPUTS` 和 `BSTINPUTS`, 一个简单的方法是将 `xjtuthesis/base` 文件夹内的所有文件复制到与你要编译的 `.tex` 文件相同的目录后再进行编译.
 
-注意2: 很多 LaTeX 编辑器默认使用 `latex` 命令编译, 而不是 `xelatex`. 如果你看到关于 `fontspec` 包的报错, 很可能你应该改用 `xelatex`.
+__注意 2__: 很多 LaTeX 编辑器默认使用 `latex` 命令编译, 而不是 `xelatex`. 如果你看到关于 `fontspec` 包的报错, 很可能你应该改用 `xelatex`.
 
