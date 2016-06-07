@@ -17,7 +17,8 @@ This page needs to be largely imporved to refelect new changes in the project.
   * [FreeSerif](https://www.freedesktop.org/wiki/Software/CJKUnifonts://www.gnu.org/software/freefont/)
   * [AR PL UMing (AR PL 上海宋)](https://www.freedesktop.org/wiki/Software/CJKUnifonts/Download/)
 
-具体的启用方法为解除文档中对 `propfont` 一行的注释来启用版权字体. Windows 用户通常会选择使用版权字体，因为他们的电脑里通常已经安装了 Times New Roman 和 SimSun 字体.
+具体的启用方法为解除文档中对 `propfont` 一行的注释来启用版权字体.
+Windows 用户一般会选择使用版权字体，因为他们的电脑里通常已经安装了 Times New Roman 和 SimSun 字体.
 
 注意: 解除注释也就是把这行开头的百分号删掉. **因为无视本行说明而导致的编译错误, 作者将不予解释.**
 
