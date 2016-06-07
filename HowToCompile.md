@@ -87,7 +87,7 @@ make master
 # 或者
 make doctor
 ```
-命令来完成编译.
+命令来完成编译. 你可以直接查看 `Makefile` 文件来了解编译具体使用的命令, 以及其他一些可用的目标.
 
 不出意外的话, 你应该可以在 `build` 文件夹中找到生成的 `pdf` 文件, 文件名为 `bachelor.pdf` 或 `master.pdf` 或 `doctor.pdf`.
 
