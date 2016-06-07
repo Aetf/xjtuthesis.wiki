@@ -89,7 +89,7 @@ make doctor
 ```
 命令来完成编译.
 
-不出意外的话, `pdf` 文件应该已经生成了, 文件名为 `build/bachelor.pdf` 或 `build/master.pdf` 或 `build/doctor.pdf`.
+不出意外的话, 你应该可以在 `build` 文件夹中找到生成的 `pdf` 文件, 文件名为 `bachelor.pdf` 或 `master.pdf` 或 `doctor.pdf`.
 
 ##### 在图形界面下编译
 用你的 LaTeX 编辑器打开你要编译的`.tex`文件，在编译前你需要执行以下步骤
