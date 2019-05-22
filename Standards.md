@@ -4,6 +4,7 @@
 
 ## 本科毕业论文 ##
 
+  * [2019届本科毕业设计(论文)工作手册](http://pts.xjtu.edu.cn:8080/UpLoadFile/429099.pdf) (为防止官方链接失效，副本文件在[这里](standards/bachelor2019.pdf))
   * [2012届本科毕业设计(论文)工作手册](http://dean.xjtu.edu.cn/Content/2012/File/431678269521.doc) (警告: 这是一枚Word文档. PDF文件在[这里](standards/bachelor2012.pdf))
 
 ## 研究生毕业论文 ##
